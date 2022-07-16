@@ -1,18 +1,68 @@
-# Reverse a Linked List
-<img width="165" alt="image" src="https://user-images.githubusercontent.com/77200627/179359823-c3ec177e-2aae-41b4-a24d-eb318d17b92c.png">
-->Use dummy node to keep track of the previous node.
-->Use nxt node to keep the track of the next node.
-->Use dummy and nxt to reverse the links of head.
+_SDE Sheet questions_
+
+1. **Reverse a Linked List**
+<img width="344" alt="image" src="https://user-images.githubusercontent.com/77200627/179359823-c3ec177e-2aae-41b4-a24d-eb318d17b92c.png">
+_->Use dummy node to keep track of the previous node._
+_->Use nxt node to keep the track of the next node._
+_->Use dummy and nxt to reverse the links of head._
 ***
 
-# Find the middle of LinkedList
-<img width="165" alt="image" src="https://user-images.githubusercontent.com/77200627/179360010-ba2e4665-1c65-4f59-84cd-262a9bea3cd3.png">
-->2 pointer technique.
+2. **Find the middle of LinkedList**
+<img width="v344" alt="image" src="https://user-images.githubusercontent.com/77200627/179360010-ba2e4665-1c65-4f59-84cd-262a9bea3cd3.png">
+_->2 pointer technique._
 ***
 
-# Merge two sorted Linked List
+3. **Merge two sorted Linked List**
+<img width="344" alt="image" src="https://user-images.githubusercontent.com/77200627/179360775-4d94c7bd-f336-4965-942c-a29f99cf1950.png">
+***
 
+4. **Remove N-th node from back of LinkedList**
+_(->Brute force: Calculate the length of the LL. Then substrach N from length say t, the next node has to be deleted. Point t->next to t->next->next_
+Complexity: O(2n))
+Optimised: complexity O(n):
+<img width="344" alt="image" src="https://user-images.githubusercontent.com/77200627/179361710-e69522ff-ad54-4b82-8e80-32664e3a6a09.png">
+_->2 pointers. Point fast and slow to dummy whose next points to head(Handles the edge case where the first node has to be deleted)._
+_->Move fast till N distance, then move fast and slow both step by step till fast reaches null._
+_->Point slow->next to slow->next->next and return dummy.next._
+***
 
+5. Add two numbers as LinkedList
+<img width="344" alt="image" src="https://user-images.githubusercontent.com/77200627/179362668-02d4ee82-1923-4aba-ac71-f257284668fe.png">
+***
 
+6. Delete a given Node when a node is given.(0(1) solution)
+<img width="344" alt="image" src="https://user-images.githubusercontent.com/77200627/179362785-e557eb7a-7d3f-4e60-89db-68e15ef8c54f.png">
+***
+
+7. Find intersection point of Y LinkedList
+(1st Approach: For each node in one LL check all the node of other LL is equal return otherwise return null. Complexity: O(n*m))
+(2nd Approach: Hashing each node of one LL into a hashtable, then check in the other LL if node is present in hashTable return. Complexity: Time:O(n+m), Space:O(n))
+Optimal Approach
+<img width="344" alt="image" src="https://user-images.githubusercontent.com/77200627/179363906-b6f50649-821b-4712-ba66-3d4865e500a4.png">
+(Optimal Approach
+1st: Calulate the length of both the LL in one iteration. Substract the 2 lengths, and move the head of longer LL that many number of times. Now both the heads stand at same position. Move both the heads simultaneously and return when equal. Complexity: O(2m) - [Difficult to code]
+2nd: Move both the LL simultaneously till they become equal. If any one LL reaches the end assign it to the head of other LL. In the second iteration after both have crossed null, they will be at same position. Return when equal. Complexity: O(2m))
+***
+
+8. Detect a cycle in Linked List
+(Brute force: Use HastSet)
+Optimal:
+<img width="344" alt="image" src="https://user-images.githubusercontent.com/77200627/179364078-fdc5e8cd-8438-4d6b-8306-fa08211ef843.png">
+***
+
+9. Reverse a LinkedList in groups of size k.
+<img width="344" alt="image" src="https://user-images.githubusercontent.com/77200627/179364328-86c8ab29-6c43-4b9e-a979-61e5fc616cd7.png">
+***
+
+10. Check if a LinkedList is palindrome or not.
+<img width="344" alt="image" src="https://user-images.githubusercontent.com/77200627/179364418-2e0735b5-a298-4f25-825c-1a7d90125606.png">
+***
+
+11. Find the starting point of the Loop of LinkedList
+<img width="344" alt="image" src="https://user-images.githubusercontent.com/77200627/179364459-e5569519-65b6-488c-b26d-5181bc71126b.png">
+***
+
+12. Flattening of a LinkedList
+<img width="344" alt="image" src="https://user-images.githubusercontent.com/77200627/179364505-e26dbbc0-1ea9-4700-a63f-c0916cb31db3.png">
 
 
