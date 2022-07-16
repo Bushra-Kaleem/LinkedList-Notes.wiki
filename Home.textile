@@ -1,0 +1,18 @@
+# Reverse a Linked List
+<img width="165" alt="image" src="https://user-images.githubusercontent.com/77200627/179359823-c3ec177e-2aae-41b4-a24d-eb318d17b92c.png">
+->Use dummy node to keep track of the previous node.
+->Use nxt node to keep the track of the next node.
+->Use dummy and nxt to reverse the links of head.
+***
+
+# Find the middle of LinkedList
+<img width="165" alt="image" src="https://user-images.githubusercontent.com/77200627/179360010-ba2e4665-1c65-4f59-84cd-262a9bea3cd3.png">
+->2 pointer technique.
+***
+
+# Merge two sorted Linked List
+
+
+
+
+
